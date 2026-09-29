@@ -1,23 +1,20 @@
-<h1 align="center">👋 Hola, soy Oskar Bohorquez</h1>
+<h1 align="center">👋 Hola, soy Victor Hugo Sinche</h1>
 
 <h3 align="center">
-Desarrollador de Software | Backend | Frontend | Bases de Datos | Soluciones Web
+Programador Full Stack | Angular | NestJS | .NET Core | Bases de Datos
 </h3>
 
 <p align="center">
-  Apasionado por crear soluciones tecnológicas reales, limpias, seguras y funcionales.
-  Me enfoco en desarrollar sistemas eficientes, escalables y orientados a resolver problemas concretos.
+  Desarrollo sistemas web completos, desde la interfaz hasta la base de datos.
+  Me enfoco en soluciones limpias, escalables y orientadas a resolver problemas concretos.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tu-linkedin" target="_blank">
+  <a href="https://www.linkedin.com/in/victor-hugo-sinche-panduro-876b28419" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:tu-correo@gmail.com">
+  <a href="mailto:sinchevictorhugo@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contacto-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://tu-portafolio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-Web-black?style=for-the-badge&logo=vercel" />
   </a>
 </p>
 
@@ -25,11 +22,11 @@ Desarrollador de Software | Backend | Frontend | Bases de Datos | Soluciones Web
 
 ## 🚀 Sobre mí
 
-Soy desarrollador de software con interés en la creación de aplicaciones web modernas, sistemas backend robustos y soluciones digitales enfocadas en la experiencia del usuario.
+Soy programador full stack de Lima, Perú, con 2 años de experiencia construyendo aplicaciones web con Angular en el frontend y NestJS o .NET Core en el backend.
 
-Actualmente estoy trabajando en mi portafolio profesional, fortaleciendo mis habilidades en desarrollo web, arquitectura de software, bases de datos y buenas prácticas de programación.
+Además de mi trabajo, desarrollo proyectos propios tipo SaaS multitenant para comercio y transporte en Perú, y experimento con herramientas para mejorar mi flujo de trabajo con IA.
 
-Me gusta construir proyectos reales, bien estructurados y con código limpio, priorizando la seguridad, el rendimiento y la mantenibilidad.
+Estudio Ingeniería de Sistemas mientras trabajo, y me gusta construir proyectos reales, bien estructurados y mantenibles.
 
 ---
 
@@ -38,140 +35,121 @@ Me gusta construir proyectos reales, bien estructurados y con código limpio, pr
 ### Lenguajes de programación
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,php,python,html,css" />
+  <img src="https://skillicons.dev/icons?i=ts,js,cs,php,html,css" />
 </p>
 
 ### Frontend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=angular" />
 </p>
+
+PrimeNG (tema Sakai)
 
 ### Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,spring" />
+  <img src="https://skillicons.dev/icons?i=nestjs,dotnet,laravel,prisma" />
 </p>
+
+ASP.NET Core, NestJS, Laravel, Prisma ORM
 
 ### Bases de datos
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
+
+MySQL y Microsoft SQL Server
 
 ### Herramientas y entorno
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker" />
 </p>
 
 ---
 
 ## 📌 Áreas de interés
 
-- Desarrollo de sistemas web
-- Backend y APIs REST
-- Diseño y modelado de bases de datos
-- Seguridad en aplicaciones
-- Desarrollo frontend moderno
+- Desarrollo de sistemas web full stack
+- APIs REST con NestJS y .NET Core
+- Arquitecturas multitenant y SaaS
+- Modelado de bases de datos
 - Automatización de procesos
-- Arquitectura limpia y buenas prácticas
-- Optimización de rendimiento
+- Integración de IA y LLMs en aplicaciones
+- Buenas prácticas y código limpio
 
 ---
 
 ## 💼 Proyectos destacados
 
-### 🏟️ Sistema de Reservas Deportivas
+### 🚌 Boletería API
 
-Sistema web orientado a la gestión de reservas de canchas deportivas, permitiendo consultar disponibilidad, registrar reservas, controlar pagos y administrar horarios.
+SaaS multitenant para gestión de boletos y pasajeros en empresas de transporte interprovincial en Perú.
 
-**Tecnologías:** Laravel, MySQL, JavaScript, Bootstrap  
-**Características principales:**
-
-- Gestión de usuarios y roles
-- Registro de complejos deportivos
-- Control de disponibilidad de canchas
-- Reservas con validación de horarios
-- Gestión de pagos y comprobantes
-- Panel administrativo
-
-🔗 Repositorio: [Ver proyecto](https://github.com/tuusuario/tu-repositorio)
+**Tecnologías:** NestJS, Prisma, MySQL, Angular
 
 ---
 
-### 📦 Sistema de Inventario
+### 🛒 Sistema POS
 
-Aplicación para controlar productos, entradas, salidas, stock y reportes básicos de inventario.
+SaaS de punto de venta pensado para comercios peruanos.
 
-**Tecnologías:** PHP, MySQL, JavaScript, HTML, CSS  
-**Características principales:**
-
-- Registro de productos
-- Control de stock
-- Gestión de categorías
-- Movimientos de entrada y salida
-- Reportes administrativos
-
-🔗 Repositorio: [Ver proyecto](https://github.com/tuusuario/tu-repositorio)
+**Tecnologías:** NestJS, Prisma, MySQL, Angular
 
 ---
 
-### 🌐 Portafolio Web Personal
+### 🕹️ Pixel Agent Office
 
-Portafolio profesional para mostrar habilidades, tecnologías, proyectos y experiencia como desarrollador.
+Oficina en pixel art 2D que muestra en tiempo real la actividad de agentes de Claude Code, recibiendo eventos por hooks y transmitiéndolos por WebSockets.
 
-**Tecnologías:** React, Tailwind CSS, Vite  
-**Características principales:**
+**Tecnologías:** NestJS, Socket.IO, Canvas
 
-- Diseño responsive
-- Sección de proyectos
-- Sección de habilidades técnicas
-- Contacto directo
-- Interfaz moderna y limpia
+---
 
-🔗 Repositorio: [Ver proyecto](https://github.com/tuusuario/tu-repositorio)
+### 🔖 Para después
+
+Extensión de navegador (Manifest V3) para guardar pestañas y URLs y leerlas luego, liberando memoria del navegador. Incluye atajo de teclado, menú contextual, búsqueda y exportación/importación en JSON.
+
+**Tecnologías:** JavaScript, Chrome Extensions API
 
 ---
 
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=VictorSincheDev&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VictorSincheDev&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorSincheDev&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
 
 ## 🧠 Actualmente estoy aprendiendo
 
-- Arquitectura de software
-- Desarrollo backend avanzado
-- Seguridad en aplicaciones web
+- Integración de LLMs y agentes con IA
+- Desarrollo móvil y servicios en la nube
+- Arquitectura de software y sistemas multitenant
 - Docker y despliegue de aplicaciones
-- Optimización de bases de datos
-- Buenas prácticas con Git y GitHub
+- Métodos ágiles
 
 ---
 
 ## 🤝 Conectemos
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/tu-linkedin" target="_blank">
+  <a href="https://www.linkedin.com/in/victor-hugo-sinche-panduro-876b28419" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:tu-correo@gmail.com">
+  <a href="mailto:sinchevictorhugo@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Enviar%20correo-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://tu-portafolio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-Visitar-black?style=for-the-badge&logo=vercel" />
   </a>
 </p>
 
